@@ -1,1 +1,1 @@
-Welcome to the `sela-mobile` wiki! Here, you will find all the information you need to understand the purpose of the mobile system, gain insight into the conceptual and technical components of the mobile system, and contribute to the development thereof. Enjoy!
+Welcome to Sela's mobile Wiki! Here, you will find all the information you need to understand the purpose of the mobile system, gain insight into the conceptual and technical components of the mobile system, and contribute to the development thereof. Enjoy!
